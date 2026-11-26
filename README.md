@@ -70,17 +70,6 @@ More on my [portfolio](https://kevin-kwan.github.io/projects/) — including an 
 | Software Engineer Intern | Publicis Sapient | Jun 2023 – Aug 2023 |
 | Software Engineer — Connected & Automated Vehicles Team | Georgia Tech EcoCAR | Jan 2022 – May 2023 |
 
-## 📊 GitHub stats
-
-<div align="center">
-
-<img height="180" alt="Kevin's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Kevin-Kwan&count_private=true&hide_border=false&cache_seconds=1800&theme=dark&show_icons=true" />
-<img height="180" alt="Kevin's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kevin-Kwan&count_private=true&show_icons=true&layout=compact&cache_seconds=1800&theme=dark" />
-
-[![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/KevinKwan)
-
-</div>
-
 ---
 
 <div align="center">
