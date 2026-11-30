@@ -54,7 +54,7 @@ I build voice AI that answers the phone — conversational AI and IVR systems on
 | Project | What it is | Stack |
 | --- | --- | --- |
 | 🤖 **[CutieBot](https://github.com/Kevin-Kwan/CutieBot)** | Multi-purpose Discord bot — music, AI chat, a full server economy, moderation, and 52 slash commands. Recently rebuilt from scratch in strict TypeScript (v3). | TypeScript · discord.js · MongoDB · OpenAI |
-| 🌐 **[Portfolio Website](https://github.com/Kevin-Kwan/kevin-kwan.github.io)** | My portfolio — [kevin-kwan.github.io](https://kevin-kwan.github.io) — with all content managed as typed data. | Next.js · React · TypeScript · Tailwind CSS |
+| 🌐 **[Portfolio Website](https://kevin-kwan.github.io)** | My portfolio — [kevin-kwan.github.io](https://kevin-kwan.github.io) — with all content managed as typed data. | Next.js · React · TypeScript · Tailwind CSS |
 | 📚 **[CompAnIon](https://companion-training.vercel.app/)** | LeetCode-inspired platform that trains developers to use AI coding assistants responsibly — modules, simulations, and gamification. | Next.js · React · Firebase |
 | 🚁 **Drone Dispatch Express** | Full-stack drone grocery-delivery system coordinating customers, stores, and drone pilots (code on request). | Next.js · MySQL · REST APIs |
 | 🎮 **[Dark Ascent](https://github.com/Kevin-Kwan/Dark-Ascent/)** | Third-person 3D horror platformer built around creative movement mechanics. | Unity 3D · C# |
