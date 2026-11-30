@@ -14,9 +14,9 @@
 
 ## 🎙️ About me
 
-I build voice AI that answers the phone — conversational AI and IVR systems on **Amazon Connect** and **AWS** that resolve real customer calls. At a **major U.S. auto insurer**, I co-develop and operate a production AI billing voice agent and the Amazon Connect IVR platform behind it, owning critical payment journeys, architecture improvements, and production reliability.
+I build voice AI that answers the phone — conversational AI and IVR systems on **Amazon Connect** and **AWS** that resolve real customer calls. At **GEICO**, I co-develop and operate a production AI billing voice agent and the Amazon Connect IVR platform behind it, owning critical payment journeys, architecture improvements, and production reliability.
 
-- 💼 **Software Engineer II, Conversational AI & IVR** at a major U.S. auto insurer — Atlanta, GA (remote); promoted from Software Engineer I
+- 💼 **Software Engineer II, Conversational AI & IVR** at GEICO — Atlanta, GA (remote); promoted from Software Engineer I
 - 🎓 **Georgia Institute of Technology** — B.S. Computer Science **with Highest Honors**, GPA 3.9 · Zell Miller Scholarship · Dean's List · Faculty Honors
 - 🏆 **1st place**, 2022 U.S. Department of Energy EcoCAR Mobility Challenge — Georgia Tech EcoCAR, Connected & Automated Vehicles (V2X) team
 - 🌱 Interests: AI/ML, conversational agents, game development, web & application development
@@ -26,7 +26,7 @@ I build voice AI that answers the phone — conversational AI and IVR systems on
 
 - **AI billing voice agent (in production)** — handles payments, rescheduling, AutoPay, and billing questions in English and Spanish, with handoff to a live agent when a conversation needs one. I delivered its end-to-end make-payment flow (saved cards, scheduled payments, declined/expired-card recovery) and Pause AutoPay, re-architected it from regex- and classifier-based routing to fact-based journeys, and built the simulation-based regression quality gates that keep its releases safe.
 - **Amazon Connect IVR platform** — migrated legacy Cisco UCCE + Nuance IVR to Amazon Connect on AWS, including gradual live-cutover traffic redirection, the AWS self-service payment IVR, and the Proof of Coverage IVR. Async orchestration with Lambda and DynamoDB, AES-encrypted APIs for customer and payment data, Terraform infrastructure pipelines, Cyara testing, production support and on-call.
-- **Before that** — an AI chatbot for WhatsApp on Google Vertex AI + LangChain as a Software Engineer Intern at **Publicis Sapient**, and V2X state-machine software for Georgia Tech's EcoCAR team.
+- **Before GEICO** — an AI chatbot for WhatsApp on Google Vertex AI + LangChain as a Software Engineer Intern at **Publicis Sapient**, and V2X state-machine software for Georgia Tech's EcoCAR team.
 
 ## 🛠️ Tech stack
 
@@ -65,7 +65,7 @@ More on my [portfolio](https://kevin-kwan.github.io/projects/) — including an 
 
 | Role | Company | When |
 | --- | --- | --- |
-| Software Engineer II — Conversational AI & IVR | Major U.S. Auto Insurer | Jul 2024 – Present |
+| Software Engineer II — Conversational AI & IVR | GEICO | Jul 2024 – Present |
 | Software Engineer Intern | Publicis Sapient | Jun 2023 – Aug 2023 |
 | Software Engineer — Connected & Automated Vehicles Team | Georgia Tech EcoCAR | Jan 2022 – May 2023 |
 
