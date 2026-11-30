@@ -4,7 +4,7 @@
 
 ### Software Engineer II · Conversational AI & Voice Agents
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=660&lines=I+build+voice+AI+that+answers+the+phone;Conversational+AI+%26+IVR+on+Amazon+Connect+%2B+AWS;Sierra+AI+%C2%B7+Amazon+Lex+%C2%B7+Lambda+%C2%B7+DynamoDB)](https://kevin-kwan.github.io)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=660&lines=I+build+voice+AI+that+answers+the+phone;Conversational+AI+%26+IVR+on+Amazon+Connect+%2B+AWS;Amazon+Lex+%C2%B7+Lambda+%C2%B7+DynamoDB)](https://kevin-kwan.github.io)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-kevin--kwan.github.io-0D1117?style=for-the-badge&logo=githubpages&logoColor=white)](https://kevin-kwan.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-kevinkwan3-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevinkwan3/)
@@ -14,9 +14,9 @@
 
 ## 🎙️ About me
 
-I build voice AI that answers the phone — conversational AI and IVR systems on **Amazon Connect** and **AWS** that resolve real customer calls. At **GEICO**, I co-develop and operate a production AI billing voice agent and the Amazon Connect IVR platform behind it, owning critical payment journeys, architecture improvements, and production reliability.
+I build voice AI that answers the phone — conversational AI and IVR systems on **Amazon Connect** and **AWS** that resolve real customer calls. At a **major U.S. auto insurer**, I co-develop and operate a production AI billing voice agent and the Amazon Connect IVR platform behind it, owning critical payment journeys, architecture improvements, and production reliability.
 
-- 💼 **Software Engineer II, Conversational AI & IVR** at GEICO — Atlanta, GA (remote); promoted from Software Engineer I
+- 💼 **Software Engineer II, Conversational AI & IVR** at a major U.S. auto insurer — Atlanta, GA (remote); promoted from Software Engineer I
 - 🎓 **Georgia Institute of Technology** — B.S. Computer Science **with Highest Honors**, GPA 3.9 · Zell Miller Scholarship · Dean's List · Faculty Honors
 - 🏆 **1st place**, 2022 U.S. Department of Energy EcoCAR Mobility Challenge — Georgia Tech EcoCAR, Connected & Automated Vehicles (V2X) team
 - 🌱 Interests: AI/ML, conversational agents, game development, web & application development
@@ -24,9 +24,9 @@ I build voice AI that answers the phone — conversational AI and IVR systems on
 
 ## 🚀 What I work on
 
-- **AI billing voice agent (Sierra AI, in production)** — handles payments, rescheduling, AutoPay, and billing questions in English and Spanish, with handoff to a live agent when a conversation needs one. I delivered its end-to-end make-payment flow (saved cards, scheduled payments, declined/expired-card recovery) and Pause AutoPay, re-architected it from regex- and classifier-based routing to fact-based journeys, and built the simulation-based regression quality gates that keep its releases safe.
+- **AI billing voice agent (in production)** — handles payments, rescheduling, AutoPay, and billing questions in English and Spanish, with handoff to a live agent when a conversation needs one. I delivered its end-to-end make-payment flow (saved cards, scheduled payments, declined/expired-card recovery) and Pause AutoPay, re-architected it from regex- and classifier-based routing to fact-based journeys, and built the simulation-based regression quality gates that keep its releases safe.
 - **Amazon Connect IVR platform** — migrated legacy Cisco UCCE + Nuance IVR to Amazon Connect on AWS, including gradual live-cutover traffic redirection, the AWS self-service payment IVR, and the Proof of Coverage IVR. Async orchestration with Lambda and DynamoDB, AES-encrypted APIs for customer and payment data, Terraform infrastructure pipelines, Cyara testing, production support and on-call.
-- **Before GEICO** — an AI chatbot for WhatsApp on Google Vertex AI + LangChain as a Software Engineer Intern at **Publicis Sapient**, and V2X state-machine software for Georgia Tech's EcoCAR team.
+- **Before that** — an AI chatbot for WhatsApp on Google Vertex AI + LangChain as a Software Engineer Intern at **Publicis Sapient**, and V2X state-machine software for Georgia Tech's EcoCAR team.
 
 ## 🛠️ Tech stack
 
@@ -40,7 +40,6 @@ I build voice AI that answers the phone — conversational AI and IVR systems on
 
 ![Amazon Connect](https://img.shields.io/badge/Amazon_Connect-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Amazon Lex](https://img.shields.io/badge/Amazon_Lex-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Sierra AI](https://img.shields.io/badge/Sierra_AI-111111?style=for-the-badge)
 ![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
 ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
 ![API Gateway](https://img.shields.io/badge/API_Gateway-FF4F8B?style=for-the-badge&logo=amazonapigateway&logoColor=white)
@@ -66,7 +65,7 @@ More on my [portfolio](https://kevin-kwan.github.io/projects/) — including an 
 
 | Role | Company | When |
 | --- | --- | --- |
-| Software Engineer II — Conversational AI & IVR | GEICO | Jul 2024 – Present |
+| Software Engineer II — Conversational AI & IVR | Major U.S. Auto Insurer | Jul 2024 – Present |
 | Software Engineer Intern | Publicis Sapient | Jun 2023 – Aug 2023 |
 | Software Engineer — Connected & Automated Vehicles Team | Georgia Tech EcoCAR | Jan 2022 – May 2023 |
 
